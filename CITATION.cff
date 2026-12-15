@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "Please cite this software and the accompanying article by Stephen Flowerday, Karl van der Schyff, Erin Flowerday, and Jake Mead."
-title: "Replication software for \"Dates, Not Only Laws: An Enforcement Clock Theory of Privacy Control Adoption\""
+title: "Replication software for \"Dates, Not Only Laws: An Enforcement Clock Theory of Responses to Privacy Regulation in Europe\""
 type: software
 version: "1.2.1-code"
 repository-code: "https://github.com/svflowerday/dates-not-only-laws"

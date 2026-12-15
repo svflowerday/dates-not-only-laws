@@ -1,4 +1,4 @@
-# Dates, Not Only Laws: An Enforcement Clock Theory of Privacy Control Adoption
+# Dates, Not Only Laws: An Enforcement Clock Theory of Responses to Privacy Regulation in Europe
 
 **Research software · version 1.2.1-code** · [Download the software ZIP](https://github.com/svflowerday/dates-not-only-laws/raw/refs/heads/main/dates-not-only-laws-1.2.1-code.zip) · [Licensed workflow](CODE_README.md)
 
@@ -33,7 +33,7 @@ The analysis scripts are unchanged from the full v1.2.1 review package. This pub
 Read the [original plan](prespec_v1.txt), [amendment](prespec_amendment_1.txt), [trend test](prespecified_trend_test_2026-12-11.md) and [authority coding notes](authority_coding_notes.md) directly on GitHub.
 
 **Archive integrity** · SHA-256 of the software ZIP:  
-`17b482b11afddf813bb1013346fd11579d4de6b970eadb880f4f589848bc2d20`
+`01f09590353c29f13430eb09674a0ea944f9be13778301bf76e32e9caa83ce04`
 
 ## Data access and citation
 

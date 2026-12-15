@@ -1,5 +1,5 @@
 {
-  "title": "Replication software for \"Dates, Not Only Laws: An Enforcement Clock Theory of Privacy Control Adoption\"",
+  "title": "Replication software for \"Dates, Not Only Laws: An Enforcement Clock Theory of Responses to Privacy Regulation in Europe\"",
   "description": "<p>The paper examines when organizations adopt consent-management tools after regulators announce a deadline. This code-only edition includes the analysis scripts, the original and amended analysis plans, regulatory coding notes and a generator for synthetic records. The tests use invented records to check the earlier site-record analysis with and without a planted response. Reproducing the empirical estimates requires independent access to the licensed Spiceworks Ziff Davis source data. Neither the source records nor the derived data tables are distributed here.</p><p>See README.md for the synthetic tests and CODE_README.md for the licensed workflow. Article authors: Stephen Flowerday, Karl van der Schyff, Erin Flowerday and Jake Mead.</p><p>Source code: <a href=\"https://github.com/svflowerday/dates-not-only-laws\">https://github.com/svflowerday/dates-not-only-laws</a>. The dataset citation is <a href=\"https://doi.org/10.7910/DVN/MSNFCT\">10.7910/DVN/MSNFCT</a>.</p>",
   "upload_type": "software",
   "creators": [
