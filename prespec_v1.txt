@@ -1,0 +1,12 @@
+Pre-specification, version 1 (written before any confirmatory analysis ran)
+
+Event and date: the CNIL cookie-consent deadline of March 31, 2021.
+Outcome: first observation at a site of any product in a named list of consent-management platforms (list attached as matched_products.csv).
+Population: sites with at least one recorded technology in the EMEA 2022 release.
+Treated country: France. Comparison: 21 EU and EEA countries.
+Excluded months: January 2016 (start of tracking) and August 2022 (batch artifact).
+Windows: six months before and six months after the treatment date.
+Measure: adoption share (adoptions divided by all first observations at the same sites in the same month), with the adoption rate per thousand sites alongside.
+Tests: difference in the change of adoption share between France and the comparison countries; a country placebo treating each comparison country as if it had been treated; a date placebo re-estimating at alternative treatment months.
+Strata: size band, sector, prior organizational engagement, parent nationality, domain.
+Hypotheses: H1 (rise in France relative to comparison), H2 (deadline effect exceeds fines effect), H3 (size/exposure gradient), H4 (reach to non-engaged organizations and jurisdiction).

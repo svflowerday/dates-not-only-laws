@@ -1,0 +1,13 @@
+Amendment 1 (fixed before the amended analysis ran)
+
+What the first analysis showed: the French series rises from the announcement (October 2020) and peaks in April 2021; the deadline-based windows put half the response in the before window. Three of the 21 comparison countries (Ireland, Spain, Italy) had run clocks of their own inside the French windows.
+
+Changes:
+1. Treatment placed at the announcement. Response window = announcement month through the month after the deadline; before window of equal length ending the month before the announcement.
+2. Ireland, Spain and Italy removed from the comparison group and analyzed as clocks in their own right; 18 comparison countries remain.
+3. H1b added: the rise peaks in the deadline month or the month after it.
+4. Product list gains Civic Cookie Control (vendor and product names now matched together).
+5. Domain stratum dropped (every site in the data operates a domain).
+6. Synthetic-control display replaced by the country placebos.
+Pooled inference: the mean of the four real estimates against the exact distribution of the mean over all 18^4 = 104,976 combinations of one placebo country per clock.
+No further changes were made after this amendment; the robustness checks (v3) and organization-level analyses (v4) were added as checks and did not alter the hypotheses or windows.

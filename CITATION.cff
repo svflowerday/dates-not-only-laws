@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "Please cite this software and the accompanying article by Stephen Flowerday, Karl van der Schyff, Erin Flowerday, and Jake Mead."
+title: "Replication software for \"Dates, Not Only Laws: An Enforcement Clock Theory of Privacy Control Adoption\""
+type: software
+version: "1.2.1-code"
+repository-code: "https://github.com/svflowerday/dates-not-only-laws"
+authors:
+  - family-names: Flowerday
+    given-names: Stephen
+    affiliation: "Augusta University"
+    orcid: "https://orcid.org/0000-0002-4591-3802"
+  - family-names: Flowerday
+    given-names: Erin
+    affiliation: "RaceTrac"
+    orcid: "https://orcid.org/0009-0000-3302-5819"
+license:
+  - MIT
+  - CC-BY-4.0
+abstract: "The paper examines when organizations adopt consent-management tools after regulators announce a deadline. This code-only edition includes the analysis scripts, the original and amended analysis plans, regulatory coding notes and a generator for synthetic records. The tests use invented records to check the earlier site-record analysis with and without a planted response. Reproducing the empirical estimates requires independent access to the licensed Spiceworks Ziff Davis source data. Neither the source records nor the derived data tables are distributed here. The software is licensed under MIT. Original documentation, analysis plans and regulatory coding notes are licensed under CC BY 4.0. These licences do not apply to third-party material or grant access to the source data."
+keywords:
+  - regulatory enforcement
+  - data protection authority
+  - GDPR
+  - ePrivacy
+  - cookie consent
+  - consent-management platform
+  - deterrence
+  - digital governance
+  - technographic data
+  - placebo test
+  - replication package
