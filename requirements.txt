@@ -1,0 +1,7 @@
+# Use 64-bit Python 3.11 or later. The organization-level script requires pandas 3.
+pandas>=3.0,<4
+numpy>=1.26
+scipy>=1.10
+matplotlib>=3.7
+python-docx>=1.1
+Pillow>=9

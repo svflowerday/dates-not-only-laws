@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+figures/regenerated_*.png
+out/
+.DS_Store
+Thumbs.db
+
+# Environments, local analysis and private working data
+.venv/
+.dnl-reviewer-*/
+.ruff_cache/
+.pytest_cache/
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.db
+*.db-*
+hostname_units_working.npz
+SpiceworksData/
+review_*/

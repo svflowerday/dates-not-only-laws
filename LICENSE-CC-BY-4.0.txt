@@ -1,0 +1,4 @@
+Original author-written documentation, plans, original coding notes and figures by Stephen Flowerday and Karl van der Schyff are available under Creative Commons Attribution 4.0 International (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+Give appropriate credit, link to the licence and indicate changes. The software is covered separately by LICENSE (MIT). Third-party material, data and data extracts are not covered by these notices. No unrestricted licence to the aggregate data tables is asserted here. The site-level records remain under the provider's licence and are not included.
