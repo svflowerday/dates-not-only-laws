@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite this software and the accompanying article by Stephen Flowerday, Karl van der Schyff, Erin Flowerday, and Jake Mead."
 title: "Replication software for \"Dates, Not Only Laws: An Enforcement Clock Theory of Responses to Privacy Regulation in Europe\""
 type: software
-version: "1.2.1-code"
+version: "1.2.2-code"
 repository-code: "https://github.com/svflowerday/dates-not-only-laws"
 authors:
   - family-names: Flowerday
@@ -16,7 +16,7 @@ authors:
 license:
   - MIT
   - CC-BY-4.0
-abstract: "The paper examines when organizations adopt consent-management tools after regulators announce a deadline. This code-only edition includes the analysis scripts, the original and amended analysis plans, regulatory coding notes and a generator for synthetic records. The tests use invented records to check the earlier site-record analysis with and without a planted response. Reproducing the empirical estimates requires independent access to the licensed Spiceworks Ziff Davis source data. Neither the source records nor the derived data tables are distributed here. The software is licensed under MIT. Original documentation, analysis plans and regulatory coding notes are licensed under CC BY 4.0. These licences do not apply to third-party material or grant access to the source data."
+abstract: "The paper examines when organizations adopt consent management tools after regulators announce a deadline. This release contains the analysis code, original and amended research plans, regulatory coding notes and checks using synthetic records. The checks test the site and account analyses with and without a simulated increase in adoption. Reproducing the empirical estimates requires independent authorization to use the 2022 source data. The release includes neither the source records nor the empirical tables. The study draws on the 2022 release of the Spiceworks Ziff Davis CI Technology Historical Data (1996–2022), downloaded from Harvard Dataverse in September 2025, when the files used in this study were publicly accessible (https://doi.org/10.7910/DVN/MSNFCT). Access to these files was subsequently restricted in July 2026. The authors do not redistribute the underlying data. The analysis code and supporting documentation are provided separately. The software is licensed under MIT. Original documentation, analysis plans and regulatory coding notes are licensed under CC BY 4.0. These licences do not apply to third-party material or grant access to the source data."
 keywords:
   - regulatory enforcement
   - data protection authority

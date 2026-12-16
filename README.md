@@ -1,12 +1,12 @@
 # Dates, Not Only Laws: An Enforcement Clock Theory of Responses to Privacy Regulation in Europe
 
-**Research software · version 1.2.1-code** · [Download the software ZIP](https://github.com/svflowerday/dates-not-only-laws/raw/refs/heads/main/dates-not-only-laws-1.2.1-code.zip) · [Licensed workflow](CODE_README.md)
+**Research software · version 1.2.2-code** · [Download the software ZIP](https://github.com/svflowerday/dates-not-only-laws/raw/refs/heads/main/dates-not-only-laws-1.2.2-code.zip) · [Analysis guide](CODE_README.md)
 
 When regulators set a date for meeting an existing obligation, when do organizations act? The paper compares the first recorded appearance of consent-management tools in Ireland, Spain, France and Italy with 18 other countries. It measures when a tool first appears on a hostname in a country. That observation alone cannot establish whether visitors gave lawful consent.
 
-## Run the software without the licensed data
+## Run the software without the source data
 
-Download and extract **[dates-not-only-laws-1.2.1-code.zip](dates-not-only-laws-1.2.1-code.zip)**. This archive contains all 31 Python scripts in their working folders. Open a terminal in the folder containing `requirements.txt` and `reproduction/`. Use a fresh 64-bit Python 3.11 or later environment. The account analysis requires pandas 3.
+Download and extract `dates-not-only-laws-1.2.2-code.zip`. Keep all 31 Python scripts in their original folders. Open a terminal in the folder containing `requirements.txt` and `reproduction/`. Use a fresh 64-bit Python 3.11 or later environment. The account analysis requires pandas 3.
 
 ```text
 python -m pip install -r requirements.txt
@@ -26,18 +26,23 @@ These runs test the implementation. They do not recover the paper’s estimates.
 - `prespecification/`, `later_analyses/prespecified_trend_test_2026-12-11.md` and `docs/authority_coding_notes.md`: the analysis plans, trend declaration and evidence used to classify regulators’ dates. The product lookup referred to in the first plan is omitted.
 - `MANIFEST.sha256`: checksums for the files in the extracted edition.
 
-The analysis scripts are unchanged from the full v1.2.1 review package. This public edition omits empirical tables, site records, logs, images and the review-only launchers and manuscript checks. Some scripts compare calculated statistics with expected values from the paper. The historical harness options `aggregates`, `all` and `licensed` require the full comparison files and are unavailable in this edition. Use only the two commands above for the self-tests.
+The 31 research scripts match the anonymous review edition. This revision updates the description of data access and leaves the calculations unchanged. This public edition omits empirical tables, site records, logs, images and the review-only launchers and manuscript checks. Some scripts compare calculated statistics with expected values from the paper. The historical harness options `aggregates`, `all` and `licensed` require the full comparison files and are unavailable in this edition. Use only the two commands above for the self-tests.
 
 ## Research record
 
 Read the [original plan](prespec_v1.txt), [amendment](prespec_amendment_1.txt), [trend test](prespecified_trend_test_2026-12-11.md) and [authority coding notes](authority_coding_notes.md) directly on GitHub.
 
-**Archive integrity** · SHA-256 of the software ZIP:  
-`01f09590353c29f13430eb09674a0ea944f9be13778301bf76e32e9caa83ce04`
+**Archive integrity** · SHA-256 of the software ZIP:
 
-## Data access and citation
+`e15372ad36c7f2b4e7fcfce83e0e6a6c6ca50edcdda963205c04acf97e5940fb`
 
-The source is Spiceworks Ziff Davis, *CI Technology Historical Data (1996–2022)*, Harvard Dataverse, [doi:10.7910/DVN/MSNFCT](https://doi.org/10.7910/DVN/MSNFCT). This DOI identifies the dataset, not the software. The record documents a restricted holding for UC Irvine affiliates and does not accept file-access requests. Researchers need independent authorization for the relevant delivery. The authors cannot distribute the source records or grant access.
+## Data availability
+
+The study draws on the 2022 release of the Spiceworks Ziff Davis CI Technology Historical Data (1996–2022), downloaded from Harvard Dataverse in September 2025, when the files used in this study were publicly accessible (https://doi.org/10.7910/DVN/MSNFCT). Access to these files was subsequently restricted in July 2026. The authors do not redistribute the underlying data. The analysis code and supporting documentation are provided separately.
+
+The DOI identifies the dataset. To reproduce the estimates, researchers need independent authorization to use the 2022 source data. The synthetic tests require no access to those records.
+
+## Software citation and licensing
 
 Software: Stephen Flowerday and Erin Flowerday. See `CITATION.cff` for the full citation and ORCIDs. The article authors are Stephen Flowerday, Karl van der Schyff, Erin Flowerday and Jake Mead.
 
